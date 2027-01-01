@@ -1,119 +1,44 @@
-<h1 align="center">Hi, I'm Zhimin Hou 👋</h1>
+# Zhimin Hou · 侯治民
 
-<p align="center">
-  AI undergraduate at Beihang University, building AI products, full-stack systems, and research prototypes from idea to deployment.
-</p>
+I study artificial intelligence at **Beihang University** in Beijing, class of 2028. My research focuses on how satellites choose what to observe and how we can reconstruct cities from the images they capture.
 
-<p align="center">
-  <a href="mailto:1602893545@qq.com"><img src="https://img.shields.io/badge/Email-QQ%20Mail-2f6fdd?style=flat-square&logo=maildotru&logoColor=white" alt="QQ Mail" /></a>
-  <a href="mailto:hzm18148971030@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-d14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="http://47.95.115.163"><img src="https://img.shields.io/badge/Featured%20Project-Legal%20Risk%20Platform-0f766e?style=flat-square" alt="Featured project" /></a>
-</p>
+[Space observation planner](https://github.com/Mercury-LH/space-observation-planner) · [RedWall Insight](https://github.com/Mercury-LH/RedWall-Insight) · [Gmail](mailto:hzm18148971030@gmail.com) · [QQ Mail](mailto:1602893545@qq.com)
 
-## About me
+## Selected projects
 
-I'm an Artificial Intelligence undergraduate at **Beihang University**, currently interested in the intersection of AI agents, multimodal models, reinforcement learning, and product-oriented engineering.
+### [Space Observation Planner](https://github.com/Mercury-LH/space-observation-planner) · 空间目标自主观测规划
 
-I care about turning research ideas into usable systems: from prompt design and AI workflow automation, to full-stack web apps, desktop packaging, Android delivery, and automated release pipelines.
+*Third Prize, Baidu Famou Cup (百度伐谋杯)*
 
-- 🎓 AI undergraduate at Beihang University, first-year weighted average: **94.3**
-- 🧠 Interested in **AI Agents**, **multimodal models**, **MCTS**, **RL**, and AI productization
-- 🛠️ Built full-stack systems with **Vue3**, **TypeScript**, **ECharts**, **Electron**, **Capacitor**, and **GitHub Actions**
-- 🏆 Challenge Cup Special Prize winner, arena champion
-- 📍 Based in Beijing, China
+How should ten ground stations share the work of tracking 10,000 objects over six days? Our team built a scheduler that assigns observation windows across stations and revises the plan when priorities change. We used Skyfield to check each second of the schedule against the observation constraints.
 
-## What I build
+[Explore the scheduling algorithms](https://github.com/Mercury-LH/space-observation-planner#readme) · [Run the web app locally](https://github.com/Mercury-LH/space-observation-planner/blob/web-311/docs/local-planning.md)
 
-<table>
-  <tr>
-    <td width="33%"><strong>AI products</strong><br />Workflow automation, resume screening, recruiting copilots, prompt systems, and AI-assisted evaluation loops.</td>
-    <td width="33%"><strong>Full-stack systems</strong><br />Data visualization dashboards, multi-terminal delivery, web apps, desktop packaging, Android apps, and CI releases.</td>
-    <td width="33%"><strong>Research prototypes</strong><br />Multimodal model reflection, MCTS sampling, RL algorithms, and deep learning approaches for large-scale planning.</td>
-  </tr>
-</table>
+### [RedWall Insight](https://github.com/Mercury-LH/RedWall-Insight) · 红墙智检
 
-## Featured projects
+*Technical lead · Beijing Challenge Cup, Legal Affairs Track Champion (擂主)*
 
-### Community Legal Risk Warning Platform
+I led development of a platform for exploring community legal risks in Beijing’s Xicheng District. I built the maps and case analysis views with Vue and ECharts and automated desktop and Android releases. The public repository uses synthetic cases so visitors can explore the platform without accessing personal data.
 
-**Technical Lead / Full-stack Developer** · Challenge Cup Special Prize, arena champion  
-🌐 Live project: [http://47.95.115.163](http://47.95.115.163)
+## Research
 
-A grassroots governance platform for legal risk monitoring, case analysis, legal education recommendation, and governance effectiveness evaluation.
+**Earth observation scheduling** · Project lead<br>
+I’m designing a scheduler for satellites with different sensors and energy budgets. Each observation needs a clear view of the target, a compatible sensor, and enough time to turn the satellite into position. I’m exploring learning-based scheduling with rolling-horizon replanning.
 
-- Led the product from prototype to online release, covering requirement analysis, feature design, development coordination, and version delivery.
-- Built the data visualization frontend with **Vue3**, **TypeScript**, and **ECharts**, including risk distribution maps, case profiles, statistics, and recommendation views.
-- Optimized mobile table scrolling, chart overlap, and WebView compatibility to improve cross-browser and multi-device stability.
-- Delivered multi-platform releases with **Alibaba Cloud**, **Electron**, **Capacitor**, and **GitHub Actions**, generating Windows, macOS, and Android installation packages automatically.
+**ArgusGS** · Third author, experiments and engineering<br>
+Satellite images often show rooftops more clearly than building façades. Our team used virtual camera views to help 3D Gaussian Splatting reconstruct surfaces seen from few angles. I reproduced baselines, tested how individual losses affected reconstruction, and wrote evaluation code for three DFC2019 scenes.
 
-### AI Resume Screening System
+## Industry experience
 
-**Product Intern at MiniMax**
+- **[Soloop](https://soloop.io)** · AI Product Engineer, Jul–Oct 2026<br>
+  I built tools that let founders review a marketing plan before scheduling Reddit posts or launching Google Ads campaigns. I worked on publishing checks, budget controls, and campaign monitoring.
+- **MiniMax** · Product Intern, Feb–Apr 2026<br>
+  I built a résumé screening tool that turned job requirements into review criteria and sent assessments back to recruiters through Feishu.
 
-An AI-assisted HR workflow system for resume screening and evaluation automation.
+## Teaching and honors
 
-- Designed an AI efficiency skill for HR work with **Claude Code** and **OpenClaw**.
-- Built an AI resume screening web app connected to **Feishu Bot** and the **Feishu Recruitment API**.
-- Reached over **90% similarity** between AI screening results and human HR judgment in the target workflow.
-- Helped push recruiting workflow automation across sourcing, resume screening, pre-talk, and interview scheduling, reducing repetitive HR work by over **70%**.
+I co-founded the **Beihang Embodied Intelligence Club** and have been a teaching assistant for Discrete Mathematics, Advanced Algebra, and Mathematical Analysis.
 
-### MCTS-Reflet: Multimodal LLM Self-reflection
-
-A research project exploring post-training sampling and reinforcement learning methods for text-to-image self-reflection in unified multimodal models.
-
-- Worked on solution design and literature review.
-- Studied sampling algorithms and RL algorithms for multimodal self-reflection.
-- Compared different methods through theoretical analysis and experiments on general text-to-image benchmarks.
-
-### Large-scale Satellite Constellation Planning
-
-A research project applying deep learning to large-scale satellite constellation planning.
-
-- Served as project lead, coordinating progress and developing the core idea.
-- Explored learning-based planning methods that improve accuracy while reducing time and space complexity.
-
-## Experience
-
-- **MiniMax**, Product Intern, 2026.02 to 2026.04  
-  AI recruiting workflow automation, HR efficiency tools, resume screening, and Feishu integration.
-
-- **Beihang University**, Teaching Assistant for Discrete Mathematics, 2026.03 to present  
-  Prompt design and optimization for AI-assisted homework grading, plus student Q&A support.
-
-- **ByteDance**, Student Lead for University-Enterprise Collaboration, 2025.10 to 2026.01  
-  Recruitment and daily management for a data annotation service center.
-
-## Tech stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Vue3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue3" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" alt="ECharts" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
-</p>
-
-## Awards
-
-- Challenge Cup Special Prize, arena champion
-- First Prize, Contemporary Undergraduate Mathematical Contest in Modeling
-- Meritorious Winner, Mathematical Contest in Modeling
-- Beihang University Outstanding Student
-- Academic Competition First-class Scholarship
-- Practical Work Second-class Scholarship
-
-## Contact
-
-If you are interested in AI products, full-stack systems, multimodal research, or student-led technical projects, feel free to reach out.
-
-- QQ Mail: [1602893545@qq.com](mailto:1602893545@qq.com)
-- Gmail: [hzm18148971030@gmail.com](mailto:hzm18148971030@gmail.com)
-
-<p align="center">
-  <sub>Building systems that connect research ideas with real users.</sub>
-</p>
+- Selected for Unitree’s inaugural *Tiancai Shaonian* program and Beihang’s inaugural Tseng Hin-chi Talent Program.
+- First Prize in the Feng Ru Cup main track and the Beijing Division (Group A) of the China Undergraduate Mathematical Contest in Modeling.
+- **Languages** · Chinese and English (IELTS 7.0)
